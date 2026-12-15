@@ -22,9 +22,12 @@ Standard library only. No installs, no secrets, no network.
 
 ## Windows download
 
-A ready-made fol-metric-gap.exe is attached to each GitHub release. Windows may
+A ready-made Fol-Metric-Gap.exe is attached to each GitHub release. Windows may
 show a SmartScreen warning because the file is not code-signed. Compare its
 SHA-256 checksum with the one in the release notes before running it.
+
+- [Download Fol-Metric-Gap.exe](https://github.com/polarvapourer/Fol-Metric-Gap/releases/download/v1.0.0/Fol-Metric-Gap.exe)
+- [View the latest release](https://github.com/polarvapourer/Fol-Metric-Gap/releases/latest)
 
 ## Limits
 
@@ -33,6 +36,10 @@ SHA-256 checksum with the one in the release notes before running it.
 - The BLEU-2 here is a simplified version, so its numbers will not match the paper's.
 - 10 hand-made statements is an illustration, not a result.
 
-## Licence
+## Refrences
 
-MIT, see the LICENSE.
+Sang, F., Gabriel, M. and Wang, P. (2026). Evaluating LLM translation into first-order logic: Surface similarity and prover accuracy. arXiv. Available at: [Evaluating LLM translation into first-order logic: Surface similarity and prover accuracy Paper](https://arxiv.org/abs/2612.18742v1).
+
+## License
+
+MIT, see the [LICENSE](https://github.com/polarvapourer/Fol-Metric-Gap/blob/main/LICENSE).
