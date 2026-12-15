@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets (this project has none, but keep the habit)
+.env
+
+# Editors
+.idea/
+.vscode/
+
+# Logs and generated output
+*.log
+output/
+
+# PyInstaller build output (the .exe goes on the GitHub release, not in the repo)
+build/
+dist/
+*.spec
