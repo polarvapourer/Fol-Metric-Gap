@@ -36,7 +36,7 @@ SHA-256 checksum with the one in the release notes before running it.
 - The BLEU-2 here is a simplified version, so its numbers will not match the paper's.
 - 10 hand-made statements is an illustration, not a result.
 
-## Refrences
+## References
 
 Sang, F., Gabriel, M. and Wang, P. (2026). Evaluating LLM translation into first-order logic: Surface similarity and prover accuracy. arXiv. Available at: [Evaluating LLM translation into first-order logic: Surface similarity and prover accuracy Paper](https://arxiv.org/abs/2612.18742v1).
 
